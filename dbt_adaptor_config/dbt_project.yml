@@ -32,3 +32,16 @@ models:
   dbt_adaptor_config:
     bronze:
       +materialized: table   # you can config here as tabel or view which creates in databricks catalog
+      +schema: bronze
+
+    silver:
+        +materialized: table   # you can config here as tabel or view which creates in databricks catalog
+        +schema: silver
+
+    gold:
+        +materialized: table   # you can config here as tabel or view which creates in databricks catalog
+        +schema: gold
+
+seeds:
+  dbt_adaptor_config:
+    +schema: bronze
