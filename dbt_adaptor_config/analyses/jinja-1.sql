@@ -1,0 +1,1 @@
+{%- set var_name = "DBT Adaptor" -%} {{- var_name -}}
