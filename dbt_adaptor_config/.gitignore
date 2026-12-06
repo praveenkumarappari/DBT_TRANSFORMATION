@@ -1,7 +1,28 @@
 
-target/
-dbt_packages/
-logs/
-.env
+
 profiles.yml
 .user.yml
+
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+
+# dbt artifacts
+target/
+logs/
+dbt_packages/
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.log
+structure.txt
