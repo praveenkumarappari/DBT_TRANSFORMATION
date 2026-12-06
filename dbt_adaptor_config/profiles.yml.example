@@ -1,0 +1,19 @@
+dbt_adaptor_config:
+  outputs:
+    dev:
+      catalog: dbt_modular_dev
+      host: dbc-6aaf7249-d89c.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/313c60d0cc912f43
+      schema: default
+      threads: 1
+      token: "{{ env_var('DATABRICKS_DEV_TOKEN') }}"
+      type: databricks
+    prod:
+      catalog: dbt_modular_prod
+      host: dbc-6aaf7249-d89c.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/313c60d0cc912f43
+      schema: default
+      threads: 1
+      token: "{{ env_var('DATABRICKS_PROD_TOKEN') }}"
+      type: databricks
+  target: dev

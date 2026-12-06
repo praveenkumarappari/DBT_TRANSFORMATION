@@ -8,3 +8,13 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Local dbt credentials and user settings
+**/profiles.yml
+**/.user.yml
+**/.env
+**/.env.*
+!**/.env.example
+
+# dbt logs outside the project directory
+/logs/
